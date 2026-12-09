@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Write one line to /output/entry.txt.
+"""Famous Last Words Before Prod Breaks.
 
-The line is the famous last words of an AI coding agent, spoken
-right before it breaks production.
+Writes the one line an AI coding agent says right before it breaks
+production, to /output/entry.txt. Stdlib only, deterministic.
 """
 
 import os
